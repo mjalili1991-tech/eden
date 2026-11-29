@@ -33,20 +33,20 @@ Audio: a low dark drone fading in, the whisper of silk sliding over silk, a fain
 Duration: 5 seconds.
 ```
 
-## پلان ۲ — دوخت کت (۳ تا ۷ ثانیه)
+## پلان ۲ — برش پشم روی خط گچ (۳ تا ۷ ثانیه)
 
 **Keyframe — Nano Banana 2 · 9:16 · 2K**
 
 ```text
-Create a vertical 9:16 macro photograph of the lapel of a black wool tailored jacket. A line of hand stitches in deep wine red #6B0F1A thread runs diagonally from lower right to upper left across the black wool. At the upper end, a fine steel needle has just pierced the cloth and the wine red thread trails from its eye, still slack. The fingertips of a tailor's hand, bare skin with visible knuckle creases, hold the needle from the right edge of the frame. A low raking cold light from the right picks out every fibre and the tiny wool hairs along the stitch line; the rest of the jacket sinks into near-black #0A0A0B. Very shallow depth of field, focus on the nearest stitch. Natural skin texture, fine film grain, natural contrast. The frame contains no text, labels or logos.
+Create a vertical 9:16 macro photograph of black wool cloth lying flat on a dark cutting table. A single straight line of tailor's chalk in deep wine red #6B0F1A runs diagonally from lower right to upper left across the wool. A pair of heavy steel tailor's shears with long blades has already begun the cut: a clean narrow slit opens in the wool along the chalk line, from the lower right up to the blade tips, where the blades are open and about to close. Only the fingers and knuckles of a tailor's bare hand are visible, gripping the shears' bow handle at the right edge of the frame. A low raking cold light from the right picks out every wool fibre along the cut edges, the fine chalk dust and the bright bevel of the steel; the rest of the table sinks into near-black #0A0A0B. Very shallow depth of field, focus on the blade tips. Natural skin texture, fine film grain, natural contrast. The frame contains no text, labels, measurements or logos.
 ```
 
 **Video — Gemini Omni Flash · image-to-video · 9:16 · 6 s**
 
 ```text
-Maintain the jacket, hand and lighting from the first frame. Locked static camera, 100mm macro feel. The tailor's fingers pull the needle up and away to the right; the wine red thread draws through the wool, slides along the stitch line and pulls taut, the last stitch tightening into the cloth with a small pucker of the fibres. Focus racks slowly along the stitch line, following the thread from the near stitch to the needle. The hand leaves frame right; the taut wine thread remains.
+Maintain the cloth, shears, hand and lighting from the first frame. Locked static camera, 100mm macro feel. The blades close in one smooth, unhurried stroke and glide on along the wine red chalk line; the black wool parts cleanly ahead of the steel, the two cut edges folding slightly apart, a few wool fibres and specks of chalk dust lifting in the raking cold light. Focus racks slowly along the chalk line, following the blades. The shears open again, the hand withdraws out of frame to the right, and the clean cut stays, a thin wine red edge along it. The hand keeps natural proportions with five fingers. No text, labels or logos.
 
-Audio: a short dry pull of thread through wool, one soft tick as the stitch tightens, low drone underneath. No music.
+Audio: one crisp dry snip of shears through wool, a faint rustle of fibres, low drone underneath. No music.
 Duration: 6 seconds.
 ```
 
