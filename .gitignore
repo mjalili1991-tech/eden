@@ -8,7 +8,10 @@ journal.jsonl
 .venv/
 .ruff_cache/
 .mypy_cache/
-.claude/
+.claude/*
+!.claude/skills/
+!.claude/agents/
+!.claude/SKILLS.md
 
 # ESPHome — WiFi creds + build artifacts, never commit
 esphome/secrets.yaml
