@@ -26,6 +26,8 @@ packages = ["eden", "eden.methods", "eden.gardener"]
 [tool.ruff]
 line-length = 100
 target-version = "py311"
+# Vendored third-party agent skills: not our code, keep them as upstream ships them.
+extend-exclude = [".claude"]
 
 [tool.ruff.lint]
 # pyflakes/pycodestyle errors, isort, pyupgrade, bugbear, flake8-simplify
